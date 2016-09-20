@@ -1,1 +1,1 @@
-Welcome to the shortcuts wiki!
+# Shortcuts 
